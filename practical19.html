@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">Student Portal</a>
+
+            <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#register">Register</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Welcome Section -->
+    <div id="home" class="container text-center mt-4">
+
+        <h1>Welcome to Student Portal</h1>
+
+        <p>Manage your courses and student information.</p>
+
+        <button class="btn btn-primary">
+            Get Started
+        </button>
+
+    </div>
+
+    <!-- Course Cards -->
+    <div id="courses" class="container mt-5">
+
+        <h2 class="text-center mb-4">Our Courses</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+
+                <div class="card p-3">
+
+                    <div class="card-body">
+                        <h3 class="card-title">B.Tech</h3>
+
+                        <p class="card-text">
+                            Bachelor of Technology course.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            View Course
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-3">
+
+                <div class="card p-3">
+
+                    <div class="card-body">
+                        <h3 class="card-title">BCA</h3>
+
+                        <p class="card-text">
+                            Bachelor of Computer Applications.
+                        </p>
+
+                        <button class="btn btn-success">
+                            View Course
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-3">
+
+                <div class="card p-3">
+
+                    <div class="card-body">
+                        <h3 class="card-title">BBA</h3>
+
+                        <p class="card-text">
+                            Bachelor of Business Administration.
+                        </p>
+
+                        <button class="btn btn-danger">
+                            View Course
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Registration Form -->
+    <div id="register" class="container mt-5 mb-5">
+
+        <h2 class="text-center">Student Registration</h2>
+
+        <form>
+
+            <div class="mb-3">
+                <label class="form-label">Student Name</label>
+
+                <input type="text" class="form-control"
+                placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+
+                <input type="email" class="form-control"
+                placeholder="Enter your email" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Select Course</label>
+
+                <select class="form-select" required>
+                    <option value="">Choose Course</option>
+                    <option>B.Tech</option>
+                    <option>BCA</option>
+                    <option>BBA</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Register
+            </button>
+
+            <button type="reset" class="btn btn-secondary">
+                Clear
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3">
+
+        <p>Copyright 2026 Student Portal</p>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>

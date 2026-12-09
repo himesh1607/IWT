@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My College Portal</h1>
+        <p>Welcome to Student Portal</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome Students</h2>
+        <p>
+            Welcome to our college student portal.
+            Here you can find course information
+            and contact details.
+        </p>
+
+        <button onclick="alert('Welcome to Student Portal!')">
+            Get Started
+        </button>
+    </section>
+
+    <section id="about">
+        <h2>About Our College</h2>
+        <p>
+            Our college provides quality education
+            and helps students learn new skills.
+        </p>
+    </section>
+
+    <section id="courses">
+        <h2>Our Courses</h2>
+        <ul>
+            <li>B.Tech</li>
+            <li>BCA</li>
+            <li>BBA</li>
+            <li>MCA</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form onsubmit="showMessage(event)">
+
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Message:</label>
+            <textarea required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="feedback"></p>
+    </section>
+
+    <footer>
+        <p>Copyright 2026 My College Portal</p>
+    </footer>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+
+            document.getElementById("feedback").innerHTML =
+                "Your message has been submitted successfully!";
+        }
+    </script>
+
+</body>
+</html>

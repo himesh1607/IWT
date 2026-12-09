@@ -1,0 +1,50 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: navy;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    height: 220px;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.card h2 {
+    color: blue;
+}
+
+.card p {
+    color: gray;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: blue;
+}

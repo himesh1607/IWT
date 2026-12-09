@@ -1,0 +1,40 @@
+
+/* Element Selector */
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Element Selector */
+h1 {
+    color: navy;
+    text-align: center;
+    font-size: 30px;
+}
+
+/* Class Selector */
+.box {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid black;
+}
+
+/* ID Selector */
+#heading {
+    color: purple;
+    font-size: 24px;
+    text-decoration: underline;
+}
+
+/* Group Selector */
+h2, h3 {
+    font-family: Arial;
+}
+
+/* List Styling */
+li {
+    color: brown;
+    margin: 10px;
+}
